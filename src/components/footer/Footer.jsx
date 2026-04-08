@@ -1,4 +1,9 @@
-import { FaFacebook, FaInstagram, FaTwitter } from "react-icons/fa";
+import {
+  FaFacebook,
+  FaInstagram,
+  FaRegCopyright,
+  FaTwitter,
+} from "react-icons/fa";
 
 const Footer = () => {
   return (
@@ -9,7 +14,8 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <h2 className="text-2xl font-bold text-white mb-4">DigiApp</h2>
             <p className="text-sm leading-relaxed text-gray-400 max-w-md mx-auto sm:mx-0 pr-0 md:pr-22">
-             Premium digital tools for creators, professionals, and businesses. Work smarter with our suite of powerful tools.
+              Premium digital tools for creators, professionals, and businesses.
+              Work smarter with our suite of powerful tools.
             </p>
           </div>
 
@@ -76,7 +82,10 @@ const Footer = () => {
 
         {/* copyright section */}
         <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400 gap-4 text-center md:text-left">
-          <p>Copyright 2026 DigiApp. All rights reserved.</p>
+          <span className="flex items-center gap-1">
+            <FaRegCopyright />
+            <p> Copyright 2026 DigiApp. All rights reserved.</p>
+          </span>
 
           <div className="flex flex-wrap justify-center md:justify-end gap-6">
             <span className="hover:text-white cursor-pointer">

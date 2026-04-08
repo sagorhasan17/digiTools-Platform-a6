@@ -1,6 +1,6 @@
 const StacsSection = () => {
   return (
-    <div className="bg-linear-to-r from-blue-500 to-purple-800 mb-6 py-12 sm:py-14 font-manrope">
+    <div className="bg-linear-to-r from-blue-500 to-purple-800 py-12 sm:py-14 font-manrope">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center justify-around gap-8 md:gap-0 text-center">
           <div>
