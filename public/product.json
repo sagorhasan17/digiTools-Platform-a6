@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "name": "Starter Resume Pack",
+    "description": "Perfect for beginners who want a clean and professional resume setup.",
+    "price": 19,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "10+ modern templates",
+      "ATS-friendly resume design",
+      "Export to PDF",
+      "Easy customization",
+      "Cover letter included"
+    ],
+    "image": "https://i.ibb.co.com/23B1M5kx/operation.png"
+  },
+  {
+    "id": 2,
+    "name": "Pro Resume Builder",
+    "description": "Advanced resume creation toolkit for job seekers who want to stand out.",
+    "price": 29,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "100+ premium templates",
+      "ATS optimization",
+      "Export to PDF & DOCX",
+      "AI content suggestions",
+      "Unlimited edits"
+    ],
+    "image": "https://i.ibb.co.com/YTXTndC5/portfolio.png"
+  },
+  {
+    "id": 3,
+    "name": "Career Boost Plan",
+    "description": "A complete solution for resumes, cover letters, and portfolio creation.",
+    "price": 99,
+    "period": "yearly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Resume builder access",
+      "Portfolio website templates",
+      "Cover letter generator",
+      "LinkedIn bio suggestions",
+      "Priority support"
+    ],
+    "image": "https://i.ibb.co.com/Nnm4ZnWN/social-media.png"
+  },
+  {
+    "id": 4,
+    "name": "Portfolio Starter Kit",
+    "description": "Build a simple and attractive online portfolio with ease.",
+    "price": 25,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "5 portfolio layouts",
+      "Responsive design",
+      "Project showcase sections",
+      "Contact form support",
+      "SEO friendly"
+    ],
+    "image": "https://i.ibb.co.com/wNT1RzbL/writing-2327400-1.png"
+  },
+  {
+    "id": 5,
+    "name": "Freelancer Pro Pack",
+    "description": "Everything freelancers need to present services and attract clients.",
+    "price": 39,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Service page templates",
+      "Proposal templates",
+      "Invoice section",
+      "Client testimonial blocks",
+      "Unlimited revisions"
+    ],
+    "image": "https://i.ibb.co.com/G3cbgvBw/design-tool.png"
+  },
+  {
+    "id": 6,
+    "name": "Agency Growth Suite",
+    "description": "Designed for agencies to manage portfolios, team pages, and service showcases.",
+    "price": 149,
+    "period": "yearly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Team showcase pages",
+      "Unlimited projects",
+      "Advanced analytics",
+      "Multi-user access",
+      "Custom branding"
+    ],
+    "image": "https://i.ibb.co.com/YTXTndC5/portfolio.png"
+  },
+  {
+    "id": 7,
+    "name": "Student CV Bundle",
+    "description": "An affordable CV and cover letter package for students and freshers.",
+    "price": 15,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Student-friendly CV templates",
+      "Internship resume formats",
+      "Cover letter examples",
+      "Simple editing",
+      "PDF export"
+    ],
+    "image": "https://i.ibb.co.com/Nnm4ZnWN/social-media.png"
+  },
+  {
+    "id": 8,
+    "name": "Job Hunter Premium",
+    "description": "Built for active job seekers applying to multiple roles every week.",
+    "price": 49,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Unlimited resume versions",
+      "AI keyword matching",
+      "Job tracking dashboard",
+      "Application notes",
+      "Interview checklist"
+    ],
+    "image": "https://i.ibb.co.com/YTXTndC5/portfolio.png"
+  },
+  {
+    "id": 9,
+    "name": "Creator Media Kit",
+    "description": "Professional media kit templates for influencers, creators, and YouTubers.",
+    "price": 35,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Media kit templates",
+      "Brand collaboration pages",
+      "Social stats section",
+      "Editable design blocks",
+      "High-quality export"
+    ],
+    "image": "https://i.ibb.co.com/23B1M5kx/operation.png"
+  }
+]
