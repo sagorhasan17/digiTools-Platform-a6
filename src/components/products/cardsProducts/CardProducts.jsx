@@ -1,3 +1,4 @@
+import { toast } from "react-toastify";
 import CheckOutCard from "../card/CheckOutCard";
 import EmptyCart from "../card/EmptyCart";
 
@@ -30,7 +31,10 @@ const CardProducts = ({ selectedCard, setSelectedCard }) => {
             </span>
           </div>
           <button
-            onClick={() => setSelectedCard([])}
+            onClick={() => {
+              setSelectedCard([]);
+              toast.info("Checkout successful! Your cart has been cleared.");
+            }}
             className="w-full py-3 rounded-full text-white font-medium bg-linear-to-r from-purple-500 to-indigo-500 hover:opacity-90 transition cursor-pointer"
           >
             Proceed To Checkout
