@@ -1,3 +1,5 @@
+import { toast } from "react-toastify";
+
 const CheckOutCard = ({ card, selectedCard, setSelectedCard }) => {
   const handleRemove = (cardToRemove) => {
     const afterRemoveSelected = selectedCard.filter(
@@ -25,7 +27,10 @@ const CheckOutCard = ({ card, selectedCard, setSelectedCard }) => {
         </div>
 
         <button
-          onClick={() => handleRemove(card)}
+          onClick={() => {
+            handleRemove(card);
+            toast.error(`"${card.name}" removed from cart!`);
+          }}
           className="text-red-500 text-sm hover:underline cursor-pointer"
         >
           Remove

@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 
+import { ToastContainer } from "react-toastify";
 import Footer from "../components/footer/Footer";
 import Header from "../components/header/Header";
 import Loader from "../components/loader/Loader";
@@ -23,6 +24,8 @@ const Home = () => {
       <PricingSection />
       <WorkFlow />
       <Footer />
+      {/* react-toastify */}
+      <ToastContainer />
     </>
   );
 };

@@ -1,13 +1,14 @@
 import { useState } from "react";
 import { IoCheckmarkDoneCircleSharp } from "react-icons/io5";
+import { toast } from "react-toastify";
 
 const SingleCard = ({ product, selectedCard, setSelectedCard }) => {
   const [disabled, setDisabled] = useState(false);
 
-
   const handleAddToCart = () => {
     setDisabled(true);
     setSelectedCard(() => [...selectedCard, product]);
+    toast.success(`"${product.name}" added to cart!`);
   };
 
   return (

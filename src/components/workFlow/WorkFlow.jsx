@@ -14,7 +14,7 @@ const WorkFlow = () => {
         </p>
 
         <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button className="w-full sm:w-auto bg-white text-[#6A35FF] font-semibold px-7 py-3 rounded-full shadow-md hover:scale-105 transition duration-300 cursor-pointer">
+          <button className="w-full sm:w-auto bg-white text-[#9215F9] font-semibold px-7 py-3 rounded-full shadow-md hover:scale-105 transition duration-300 cursor-pointer">
             Explore Products
           </button>
 
