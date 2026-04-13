@@ -1,9 +1,8 @@
-import { useState } from "react";
 import CheckOutCard from "../card/CheckOutCard";
 import EmptyCart from "../card/EmptyCart";
 
 const CardProducts = ({ selectedCard, setSelectedCard }) => {
-  const [isEmpty, setIsEmpty] = useState(selectedCard.length === 0);
+  const isEmpty = selectedCard.length === 0;
   const totalPrice = selectedCard.reduce(
     (total, card) => total + card.price,
     0,
@@ -30,7 +29,10 @@ const CardProducts = ({ selectedCard, setSelectedCard }) => {
               ${totalPrice.toFixed(1)}
             </span>
           </div>
-          <button className="w-full py-3 rounded-full text-white font-medium bg-linear-to-r from-purple-500 to-indigo-500 hover:opacity-90 transition">
+          <button
+            onClick={() => setSelectedCard([])}
+            className="w-full py-3 rounded-full text-white font-medium bg-linear-to-r from-purple-500 to-indigo-500 hover:opacity-90 transition cursor-pointer"
+          >
             Proceed To Checkout
           </button>
         </div>

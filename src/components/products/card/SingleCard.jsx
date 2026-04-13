@@ -4,6 +4,7 @@ import { IoCheckmarkDoneCircleSharp } from "react-icons/io5";
 const SingleCard = ({ product, selectedCard, setSelectedCard }) => {
   const [disabled, setDisabled] = useState(false);
 
+
   const handleAddToCart = () => {
     setDisabled(true);
     setSelectedCard(() => [...selectedCard, product]);
