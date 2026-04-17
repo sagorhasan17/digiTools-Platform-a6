@@ -1,9 +1,9 @@
 import Hero from "../hero/Hero";
 import NavBar from "./../navbar/NavBar";
-const Header = () => {
+const Header = ({ cardCount }) => {
   return (
     <>
-      <NavBar />
+      <NavBar cardCount={cardCount} />
       <Hero />
     </>
   );

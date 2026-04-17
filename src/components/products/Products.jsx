@@ -2,10 +2,11 @@ import { use, useState } from "react";
 import AvailableProducts from "./availableProduct/AvailableProducts";
 import CardProducts from "./cardsProducts/CardProducts";
 
-const Products = ({ productPromise }) => {
+const Products = ({ productPromise, setCardCount }) => {
   const products = use(productPromise);
   const [selected, setSelected] = useState("Products");
   const [selectedCard, setSelectedCard] = useState([]);
+  setCardCount(selectedCard.length);
 
   return (
     <section className="bg-white font-manrope">

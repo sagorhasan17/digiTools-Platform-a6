@@ -1,6 +1,6 @@
 import { IoCartOutline } from "react-icons/io5";
 
-const NavBar = () => {
+const NavBar = ({ cardCount }) => {
   return (
     <div className="bg-gray-100 font-manrope">
       <div className="container mx-auto w-10/12">
@@ -75,9 +75,17 @@ const NavBar = () => {
             </ul>
           </div>
           <div className="navbar-end gap-1 pr-0">
-            <div className="flex gap-2">
+            <div className="flex items-center gap-2">
+              <div className="relative">
+                <IoCartOutline className="text-4xl flex items-center justify-center" />
+                {cardCount > 0 && (
+                  <span className="absolute top-0 right-0 bg-red-500 text-white rounded-full px-1 text-xs">
+                    {cardCount}
+                  </span>
+                )}
+              </div>
               <button className="rounded-full cursor-pointer text-black outline-none border-none md:text-xl text-md flex gap-2 items-center font-semibold">
-                <IoCartOutline /> Login
+                Login
               </button>
               <button className="btn btn-ghost bg-linear-to-l from-purple-500 to-blue-500 rounded-full text-white outline-none md:text-xl px-3 text-md border-none font-semibold">
                 Get Started

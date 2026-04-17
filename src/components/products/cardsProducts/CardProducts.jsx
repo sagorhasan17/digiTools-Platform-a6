@@ -9,6 +9,7 @@ const CardProducts = ({ selectedCard, setSelectedCard }) => {
     0,
   );
 
+
   return (
     <div className="min-h-screen bg-gray-100 font-manrope">
       <div className="container mx-auto rounded-2xl p-6">

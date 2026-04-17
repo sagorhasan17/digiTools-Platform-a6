@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
 
 import { ToastContainer } from "react-toastify";
 import Footer from "../components/footer/Footer";
@@ -13,12 +13,15 @@ import WorkFlow from "../components/workFlow/WorkFlow";
 const productPromise = fetch("/product.json").then((res) => res.json());
 
 const Home = () => {
+  const [cardCount, setCardCount] = useState(0);
+  console.log(cardCount);
+
   return (
     <>
-      <Header />
+      <Header cardCount={cardCount} />
       <StacsSection />
       <Suspense fallback={<Loader />}>
-        <Products productPromise={productPromise} />
+        <Products productPromise={productPromise} setCardCount={setCardCount} />
       </Suspense>
       <Steps />
       <PricingSection />
