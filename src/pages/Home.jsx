@@ -14,7 +14,6 @@ const productPromise = fetch("/product.json").then((res) => res.json());
 
 const Home = () => {
   const [cardCount, setCardCount] = useState(0);
-  console.log(cardCount);
 
   return (
     <>
